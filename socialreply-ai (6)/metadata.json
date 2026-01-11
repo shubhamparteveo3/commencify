@@ -1,0 +1,5 @@
+{
+  "name": "SocialReply AI",
+  "description": "An AI-powered dashboard for analyzing social media comments, detecting scams, and generating automated replies based on your knowledge base.",
+  "requestFramePermissions": []
+}
